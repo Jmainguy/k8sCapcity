@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/Jmainguy/k8sCapcity/compare/v1.0.5...v1.0.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** use shared Go workflows v2.1.2 ([0430d52](https://github.com/Jmainguy/k8sCapcity/commit/0430d52639cc970657dae19daaee65ade20676ea))
+
 ## [1.0.5](https://github.com/Jmainguy/k8sCapcity/compare/v1.0.4...v1.0.5) (2026-12-07)
 
 
