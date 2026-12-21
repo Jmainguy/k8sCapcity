@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.7](https://github.com/Jmainguy/k8sCapcity/compare/v1.0.6...v1.0.7) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([22d9ae4](https://github.com/Jmainguy/k8sCapcity/commit/22d9ae403149b54862ca6a7208f190bd13315a65))
+
 ## [1.0.6](https://github.com/Jmainguy/k8sCapcity/compare/v1.0.5...v1.0.6) (2026-12-07)
 
 
